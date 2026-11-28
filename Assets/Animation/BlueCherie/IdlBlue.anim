@@ -6,7 +6,7 @@ AnimationClip:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: idleBlue
+  m_Name: IdlBlue
   serializedVersion: 7
   m_Legacy: 0
   m_Compressed: 0
@@ -21,15 +21,15 @@ AnimationClip:
   - serializedVersion: 2
     curve:
     - time: 0
-      value: {fileID: 5437519715887867523, guid: d93b049d4bd85754caed4d1403c98c73, type: 3}
+      value: {fileID: -4614608654481227570, guid: 44c6c907094214e4aad665cce37dea03, type: 3}
     - time: 0.083333336
-      value: {fileID: -4722050044707518787, guid: d93b049d4bd85754caed4d1403c98c73, type: 3}
+      value: {fileID: 2799881408719421948, guid: 44c6c907094214e4aad665cce37dea03, type: 3}
     - time: 0.16666667
-      value: {fileID: 346462833420365144, guid: d93b049d4bd85754caed4d1403c98c73, type: 3}
+      value: {fileID: -1759446574461042517, guid: 44c6c907094214e4aad665cce37dea03, type: 3}
     - time: 0.25
-      value: {fileID: -4310394847956438677, guid: d93b049d4bd85754caed4d1403c98c73, type: 3}
+      value: {fileID: 2253603455031735898, guid: 44c6c907094214e4aad665cce37dea03, type: 3}
     - time: 0.33333334
-      value: {fileID: -7999684380340274784, guid: d93b049d4bd85754caed4d1403c98c73, type: 3}
+      value: {fileID: -4342657522749272773, guid: 44c6c907094214e4aad665cce37dea03, type: 3}
     attribute: m_Sprite
     path: 
     classID: 212
@@ -52,11 +52,11 @@ AnimationClip:
       isIntCurve: 0
       isSerializeReferenceCurve: 0
     pptrCurveMapping:
-    - {fileID: 5437519715887867523, guid: d93b049d4bd85754caed4d1403c98c73, type: 3}
-    - {fileID: -4722050044707518787, guid: d93b049d4bd85754caed4d1403c98c73, type: 3}
-    - {fileID: 346462833420365144, guid: d93b049d4bd85754caed4d1403c98c73, type: 3}
-    - {fileID: -4310394847956438677, guid: d93b049d4bd85754caed4d1403c98c73, type: 3}
-    - {fileID: -7999684380340274784, guid: d93b049d4bd85754caed4d1403c98c73, type: 3}
+    - {fileID: -4614608654481227570, guid: 44c6c907094214e4aad665cce37dea03, type: 3}
+    - {fileID: 2799881408719421948, guid: 44c6c907094214e4aad665cce37dea03, type: 3}
+    - {fileID: -1759446574461042517, guid: 44c6c907094214e4aad665cce37dea03, type: 3}
+    - {fileID: 2253603455031735898, guid: 44c6c907094214e4aad665cce37dea03, type: 3}
+    - {fileID: -4342657522749272773, guid: 44c6c907094214e4aad665cce37dea03, type: 3}
   m_AnimationClipSettings:
     serializedVersion: 2
     m_AdditiveReferencePoseClip: {fileID: 0}
