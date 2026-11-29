@@ -114,4 +114,9 @@ public class Door : MonoBehaviour
         activator.OnTriggerActivated -= OpenDoor;
         activator.OnTriggerReleased -= CloseDoor;
     }
+
+    public void OnDrawGizmos()
+    {
+        activator.DrawLinks(transform.position);
+    }
 }
