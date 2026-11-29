@@ -236,7 +236,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Player
   color: 0
   speed: 6
-  jumpSpeed: 13.2
+  jumpSpeed: 16
   maxFallSpeed: 18
   move:
     m_Name: Move
