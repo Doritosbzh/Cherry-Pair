@@ -5458,11 +5458,11 @@ PrefabInstance:
       objectReference: {fileID: 8300000, guid: 1f46188a1f0c9474bbd2e78ac0998d21, type: 3}
     - target: {fileID: 805275754637892183, guid: d27e006cb2cbd9e4991e233005f9bd95, type: 3}
       propertyPath: levelName
-      value: Level1
+      value: Level3
       objectReference: {fileID: 0}
     - target: {fileID: 805275754637892183, guid: d27e006cb2cbd9e4991e233005f9bd95, type: 3}
       propertyPath: nextScene
-      value: Level1
+      value: Menu
       objectReference: {fileID: 0}
     - target: {fileID: 805275754637892183, guid: d27e006cb2cbd9e4991e233005f9bd95, type: 3}
       propertyPath: titleText

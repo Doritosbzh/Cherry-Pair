@@ -40,15 +40,6 @@ public class Elevator : MonoBehaviour
         activator.OnTriggerReleased -= OnReleased;
     }
 
-#if UNITY_EDITOR
-    private void OnValidate()
-    {
-        if (activator == null)
-        {
-            Debug.LogError($"The Elevator '{name}' needs an activator");
-        }
-    }
-#endif //UNITY_EDITOR
     #endregion //Initialization
 
     public void OnActivated()

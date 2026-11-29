@@ -24,14 +24,6 @@ public class Door : MonoBehaviour
         originalPosition = door.transform.position;
     }
 
-#if UNITY_EDITOR
-    public void OnValidate()
-    {
-        if (activator == null)
-            Debug.LogError($"Door {name} needs an activator");
-    }
-#endif
-
     public void Start()
     {
         activator.OnTriggerActivated += OpenDoor;
@@ -113,10 +105,5 @@ public class Door : MonoBehaviour
     {
         activator.OnTriggerActivated -= OpenDoor;
         activator.OnTriggerReleased -= CloseDoor;
-    }
-
-    public void OnDrawGizmos()
-    {
-        activator.DrawLinks(transform.position);
     }
 }
