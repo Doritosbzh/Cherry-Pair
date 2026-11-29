@@ -3884,21 +3884,13 @@ PrefabInstance:
       propertyPath: m_Name
       value: YellowPlayer
       objectReference: {fileID: 0}
-    - target: {fileID: 3825306052232825929, guid: fa27bbf903ae0654090812e49b8092ab, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -26.78
-      objectReference: {fileID: 0}
-    - target: {fileID: 3825306052232825929, guid: fa27bbf903ae0654090812e49b8092ab, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -13.15
-      objectReference: {fileID: 0}
     - target: {fileID: 3831429725264326214, guid: fa27bbf903ae0654090812e49b8092ab, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 14.91
+      value: -11.83
       objectReference: {fileID: 0}
     - target: {fileID: 3831429725264326214, guid: fa27bbf903ae0654090812e49b8092ab, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 2.89
+      value: -10.35
       objectReference: {fileID: 0}
     - target: {fileID: 3831429725264326214, guid: fa27bbf903ae0654090812e49b8092ab, type: 3}
       propertyPath: m_LocalPosition.z
