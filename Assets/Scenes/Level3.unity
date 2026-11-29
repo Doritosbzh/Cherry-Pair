@@ -4179,11 +4179,11 @@ PrefabInstance:
       objectReference: {fileID: 446236740}
     - target: {fileID: 961333336447074263, guid: b4bb02132423cbf4185e53e29869d5f8, type: 3}
       propertyPath: destination.x
-      value: -24.5
+      value: -10.5
       objectReference: {fileID: 0}
     - target: {fileID: 961333336447074263, guid: b4bb02132423cbf4185e53e29869d5f8, type: 3}
       propertyPath: destination.y
-      value: -8
+      value: -3
       objectReference: {fileID: 0}
     - target: {fileID: 4570167879466686148, guid: b4bb02132423cbf4185e53e29869d5f8, type: 3}
       propertyPath: m_Name
