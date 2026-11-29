@@ -13,7 +13,7 @@ public class Elevator : MonoBehaviour
 
     [SerializeField] private float delayBetweenMoves = 1f;
     [SerializeField] private Activator activator;
-    private bool activated = false;
+    private Sequence seq;
     #endregion //Variables
 
 
@@ -22,17 +22,22 @@ public class Elevator : MonoBehaviour
     void Awake()
     {
         StartPosition = transform.position;
+        seq = DOTween.Sequence()
+            .AppendInterval(delayBetweenMoves).Append(transform.DOMove(destination, time))
+            .AppendInterval(delayBetweenMoves).Append(transform.DOMove(StartPosition, time))
+            .SetLoops(-1, LoopType.Restart).Pause();
     }
 
     private void Start()
     {
-        activator.OnTriggered += OnActivated;
+        activator.OnTriggerActivated += OnActivated;
+        activator.OnTriggerReleased += OnReleased;
     }
 
     private void OnDestroy()
     {
-        if (!activated)
-            activator.OnTriggered -= OnActivated;
+        activator.OnTriggerActivated -= OnActivated;
+        activator.OnTriggerReleased -= OnReleased;
     }
 
 #if UNITY_EDITOR
@@ -46,19 +51,14 @@ public class Elevator : MonoBehaviour
 #endif //UNITY_EDITOR
     #endregion //Initialization
 
-    private void UpNDown()
-    {
-        DOTween.Sequence()
-            .AppendInterval(delayBetweenMoves).Append(transform.DOMove(destination, time))
-            .AppendInterval(delayBetweenMoves).Append(transform.DOMove(StartPosition, time))
-            .SetLoops(-1, LoopType.Restart);
-    }
-
     public void OnActivated()
     {
-        activator.OnTriggered -= OnActivated;
-        activated = true;
-        UpNDown();
+        seq.Play();
+    }
+
+    public void OnReleased()
+    {
+        seq.Pause();
     }
 
     #region Utils
