@@ -2,30 +2,58 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 
-[RequireComponent(typeof(Collider2D)), RequireComponent(typeof(SpriteRenderer))]
+[RequireComponent(typeof(Collider2D))]
 public class Activator : MonoBehaviour
 {
     #region Variables
-    public bool IsActive { get; protected set; } = false;
 
-    public event Action OnTriggered = null;
+    protected int bodiesInTrigger = 0;
+    public bool IsActive => bodiesInTrigger > 0;
 
-    protected SpriteRenderer sprite;
+    public event Action OnTriggerActivated = null;
+    public event Action OnTriggerReleased = null;
+
     #endregion //Variables
 
 
 
     #region Functions
-    public void Awake()
-    {
-        sprite = GetComponent<SpriteRenderer>();
-    }
 
+    /// <summary>
+    /// calls OnTriggerActivated only when something activates it and it was NOT active before.
+    /// </summary>
     protected virtual void OnTriggerEnter2D(Collider2D other)
     {
-        IsActive = true;
-        sprite.enabled = false;
-        OnTriggered?.Invoke();
+        bodiesInTrigger++;
+        if (bodiesInTrigger == 1)
+            CallTriggerActivated();
+
+#if UNITY_EDITOR
+        Debug.Log($"Activator {name} triggeredEnter, active status '{IsActive}', active amount '{bodiesInTrigger}'");
+#endif //UNITY_EDITOR
+    }
+
+    /// <summary>
+    /// calls OnTriggerReleased only when something leaves the trigger and there is nothing left in it.
+    /// </summary>
+    protected virtual void OnTriggerExit2D(Collider2D other)
+    {
+        bodiesInTrigger--;
+        if (bodiesInTrigger == 0)
+            CallTriggerReleased();
+#if UNITY_EDITOR
+        Debug.Log($"Activator {name} triggeredExit, active status '{IsActive}', active amount '{bodiesInTrigger}'");
+#endif //UNITY_EDITOR
+    }
+
+    protected void CallTriggerActivated()
+    {
+        OnTriggerActivated?.Invoke();
+    }
+
+    protected void CallTriggerReleased()
+    {
+        OnTriggerReleased?.Invoke();
     }
 
 
