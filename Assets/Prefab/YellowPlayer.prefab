@@ -176,7 +176,7 @@ MonoBehaviour:
       m_Flags: 0
     m_Flags: 0
     m_Priority: 0
-  jumpSound: {fileID: 0}
+  jumpSound: {fileID: 8300000, guid: 3d3a653fc9bbd494ea54f93e2954aa26, type: 3}
   visual: {fileID: 3825306052232825929}
 --- !u!1 &8509315421823367708
 GameObject:

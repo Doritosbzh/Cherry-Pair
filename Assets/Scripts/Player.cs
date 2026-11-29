@@ -73,21 +73,39 @@ public class Player : MonoBehaviour
 
     void FixedUpdate()
     {
+        var elevator = CheckGround();
         var velocity = body.linearVelocity;
         velocity.x = direction * speed;
 
-        bool settled = Grounded && velocity.y <= 0.5f;
+        float carrierSpeed = 0f;
+        bool settled = Grounded && velocity.y <= carrierSpeed + 0.5f;
+        if (elevator != null && settled) velocity.y = carrierSpeed;
 
         if (jumpRequested && settled)
         {
             velocity.y = jumpSpeed;
             Grounded = false;
+            if (LevelManager.Instance != null) LevelManager.Instance.Play(jumpSound);
         }
         animator.SetBool("isJump", false);
         jumpRequested = false;
 
         velocity.y = Mathf.Max(velocity.y, -maxFallSpeed);
         body.linearVelocity = velocity;
+    }
+
+    Elevator CheckGround()
+    {
+        var b = box.bounds;
+        Grounded = false;
+        Elevator elevator = null;
+        foreach (var hit in Physics2D.OverlapBoxAll(new Vector2(b.center.x, b.min.y - 0.05f), new Vector2(b.size.x - 0.08f, 0.08f), 0f))
+        {
+            if (hit == box || hit.isTrigger) continue;
+            Grounded = true;
+            if (hit.TryGetComponent(out Elevator e)) elevator = e;
+        }
+        return elevator;
     }
 
     public void Victory()
