@@ -256,7 +256,7 @@ MonoBehaviour:
       m_Flags: 4
     - m_Name: negative
       m_Id: ca06fba4-e0f3-41ce-b0f2-3ea03c97ce21
-      m_Path: <Keyboard>/q
+      m_Path: <Keyboard>/#(Q)
       m_Interactions: 
       m_Processors: 
       m_Groups: 
@@ -264,7 +264,7 @@ MonoBehaviour:
       m_Flags: 8
     - m_Name: positive
       m_Id: 2949c8f5-2b79-44b7-bef4-cb594e1327b2
-      m_Path: <Keyboard>/d
+      m_Path: <Keyboard>/#(D)
       m_Interactions: 
       m_Processors: 
       m_Groups: 
@@ -282,7 +282,7 @@ MonoBehaviour:
     m_SingletonActionBindings:
     - m_Name: 
       m_Id: 0b0e5902-8a40-4ba7-a3fc-fa187da2a88e
-      m_Path: <Keyboard>/z
+      m_Path: <Keyboard>/#(Z)
       m_Interactions: 
       m_Processors: 
       m_Groups: 
